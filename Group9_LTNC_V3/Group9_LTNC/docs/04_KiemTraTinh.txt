@@ -1,0 +1,5 @@
+V3 — Kiem tra phat hanh
+PASS: JSON/XML hop le; solution tham chieu 2 project ton tai; kiem tra tinh hien dien cac chuc nang moi; khong dong goi appsettings.local.json, station-key.local hay PFX.
+CHUA BUILD: dotnet build khong chay duoc trong moi truong hien tai (dotnet khong duoc cai dat, exit 127).
+CHUA CHAY: WinForms, MySQL, HTTP integration test va LAN HTTPS. Can chay KIEM_THU_TU_DONG.bat tren Windows co .NET 8 SDK va MySQL.
+Khong co ket qua PASS runtime gia. Xem docs/05_TaiKhoan_MayTram.md.
